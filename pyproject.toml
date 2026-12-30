@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "misev2023-qc-checker"
-version = "0.1.0"
+version = "1.0.0"
 description = "Open-source MISEV2023 peer-review compliance checker for extracellular vesicles (EVs) with plant/tissue/organoid/MitoEV adaptations and transparent gap-remediation fee references."
 readme = "README.md"
 license = { text = "MIT" }
@@ -16,6 +16,9 @@ keywords = ["extracellular-vesicles", "exosomes", "misev2023", "quality-control"
 
 [project.urls]
 Homepage = "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html"
+Repository = "https://github.com/lifeint-evs/misev2023-qc-checker"
+OnlineDemo = "https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant"
+DOI = "https://doi.org/10.5281/zenodo.25776144"
 Pricing = "https://www.lifeint.cn/list_115.htm"
 QuoteCalculator = "https://www.lifeint.cn/quote/"
 

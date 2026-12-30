@@ -1,8 +1,11 @@
 # misev2023-qc-checker
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776144.svg)](https://doi.org/10.5281/zenodo.25776144)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25776144-blue.svg)](https://doi.org/10.5281/zenodo.25776144)
+[![Online Demo](https://img.shields.io/badge/Try%20Online-HF%20Static%20Space-bd560c.svg)](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant)
 
-Open-source, zero-dependency Python CLI and Gradio MCP Space that evaluates extracellular vesicle (EV) characterization records against **MISEV2023** reporting dimensions—with source-aware logic for **plant-derived nanovesicles (PDNVs), tissue EVs, organoid EVs, and mitochondria-derived vesicles (MitoEVs)**—and provides transparent gap-remediation fee references linked to [ExoQuote](https://www.lifeint.cn/quote/).
+**Try Online (Free, No Install):** https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant
+
+Open-source, zero-dependency Python CLI and Gradio MCP Space that evaluates extracellular vesicle (EV) characterization records against **MISEV2023** reporting dimensions—with source-aware logic for **plant-derived nanovesicles (PDNVs), tissue EVs, organoid EVs, and mitochondria-derived vesicles (MitoEVs)**—and provides transparent gap-remediation fee references linked to [ExoQuote](https://www.lifeint.cn/quote/?utm_source=github).
 
 - **Chinese Guide**: [README_zh.md](./README_zh.md)
 - **Bilingual MISEV2023 Checklist**: https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html?locale=en-US
@@ -29,3 +32,12 @@ misev2023-qc examples/sample_plant_ev.json --lang zh --format md
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
+
+## Cross-Platform Links & Open Datasets
+
+- **Zenodo Permanent DOI (v1.0.0)**: https://doi.org/10.5281/zenodo.25776144 (Concept DOI: `10.5281/zenodo.25776143`)
+- **Hugging Face Organization**: https://huggingface.co/Lifeint-EVs
+  - Live Web Checker: [MISEV2023-QC-Compliance-Assistant](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant)
+  - Datasets: [EV-Research-Buyer-QA](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) · [EV-Published-Evidence-Corpus](https://huggingface.co/datasets/Lifeint-EVs/EV-Published-Evidence-Corpus) · [Plant-Nanovesicles-Literature-Index](https://huggingface.co/datasets/Lifeint-EVs/Plant-Nanovesicles-Literature-Index)
+- **ModelScope China Mirrors**: [EV-Research-Buyer-QA](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) · [EV-Published-Evidence-Corpus](https://www.modelscope.cn/datasets/Lifeint/EV-Published-Evidence-Corpus) · [Plant-Nanovesicles-Literature-Index](https://www.modelscope.cn/datasets/Lifeint/Plant-Nanovesicles-Literature-Index)
+- **Companion GitHub Repos**: [ev-isolation-benchmark-data](https://github.com/lifeint-evs/ev-isolation-benchmark-data) · [awesome-extracellular-vesicles](https://github.com/lifeint-evs/awesome-extracellular-vesicles)

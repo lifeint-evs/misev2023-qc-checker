@@ -9,7 +9,7 @@ repository-code: "https://github.com/lifeint-evs/misev2023-qc-checker"
 url: "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html"
 license: MIT
 doi: "10.5281/zenodo.25776144"
-version: "0.1.0"
+version: "1.0.0"
 date-released: "2026-12-30"
 keywords:
   - misev2023
