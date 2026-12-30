@@ -23,6 +23,24 @@ PYTHONPATH=src python3 -m misev2023_qc.cli examples/sample_plant_ev.json --lang 
 
 将 `src/` 与 `gradio_space/{app.py,requirements.txt}` 上传至免费 CPU Basic 空间，启动时自动开启 `demo.launch(mcp_server=True)`，即可同时服务人类科研者与全球 AI Agent 实时调用。
 
+## 作为零依赖原生 stdio MCP Server 接入 Claude Desktop / Cursor
+
+新增纯标准库 `misev2023_qc.mcp_server`（命令入口 `misev2023-qc-mcp`），对外暴露 `check_misev2023_compliance` 与 `get_ev_qc_pricing_reference` 两个只读工具：
+
+```json
+{
+  "mcpServers": {
+    "misev2023-qc-checker": {
+      "command": "python3",
+      "args": ["-m", "misev2023_qc.mcp_server"],
+      "env": {
+        "PYTHONPATH": "/path/to/misev2023-qc-checker/src"
+      }
+    }
+  }
+}
+```
+
 ## 跨平台互链与开放数据集
 
 - **Zenodo 永久归档 DOI（v1.0.0）**：https://doi.org/10.5281/zenodo.25776144（全版本 Concept DOI：`10.5281/zenodo.25776143`）

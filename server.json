@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.lifeint-evs/misev2023-qc-checker",
+  "description": "Zero-dependency MISEV2023 extracellular vesicle QC compliance checker & transparent CNY fee reference MCP server (plant/tissue/organoid/MitoEV aware).",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/lifeint-evs/misev2023-qc-checker",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registry_type": "pypi",
+      "identifier": "misev2023-qc-checker",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

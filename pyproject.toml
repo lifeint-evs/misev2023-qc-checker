@@ -12,7 +12,17 @@ requires-python = ">=3.10"
 authors = [
   { name = "Xiamen Lifeint Technology Co., Ltd." }
 ]
-keywords = ["extracellular-vesicles", "exosomes", "misev2023", "quality-control", "plant-nanovesicles"]
+keywords = ["extracellular-vesicles", "exosomes", "misev2023", "quality-control", "plant-nanovesicles", "mcp-server"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
 
 [project.urls]
 Homepage = "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html"
@@ -24,6 +34,7 @@ QuoteCalculator = "https://www.lifeint.cn/quote/"
 
 [project.scripts]
 misev2023-qc = "misev2023_qc.cli:main"
+misev2023-qc-mcp = "misev2023_qc.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

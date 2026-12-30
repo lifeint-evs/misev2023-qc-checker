@@ -18,6 +18,7 @@ Open-source, zero-dependency Python CLI and Gradio MCP Space that evaluates extr
 - **Tissue, organoid & MitoEV addenda**: Checks enzymatic dissociation/lysis controls for tissues and low-input recovery workflows for organoids/MitoEVs.
 - **Transparent remediation estimates**: Automatically maps missing assays to published Lifeint unit prices (e.g., NanoFCM 200 CNY/sample, TEM 200 CNY/sample, WB 100 CNY/sample/marker with 6 free antibodies) and links to the instant quote calculator.
 - **Gradio MCP ready**: `gradio_space/app.py` launches with `mcp_server=True` for direct Hugging Face Spaces / ModelScope Studio deployment and AI Agent calling.
+- **Native stdio MCP server included**: Zero-dependency JSON-RPC 2.0 MCP server (`misev2023-qc-mcp`) exposes `check_misev2023_compliance` and `get_ev_qc_pricing_reference` directly to Claude Desktop, Cursor, and any MCP client.
 
 ## Quick Start
 
@@ -32,6 +33,24 @@ misev2023-qc examples/sample_plant_ev.json --lang zh --format md
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
+
+## Use as a Native stdio MCP Server (Claude Desktop / Cursor)
+
+```json
+{
+  "mcpServers": {
+    "misev2023-qc-checker": {
+      "command": "python3",
+      "args": ["-m", "misev2023_qc.mcp_server"],
+      "env": {
+        "PYTHONPATH": "/path/to/misev2023-qc-checker/src"
+      }
+    }
+  }
+}
+```
+
+Once published to PyPI via the included Trusted Publishing workflow (`.github/workflows/publish-pypi.yml`), you can also run `misev2023-qc-mcp` after `pip install misev2023-qc-checker`.
 
 ## Cross-Platform Links & Open Datasets
 
