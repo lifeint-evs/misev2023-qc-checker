@@ -1,5 +1,7 @@
 # misev2023-qc-checker
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25776144.svg)](https://doi.org/10.5281/zenodo.25776144)
+
 Open-source, zero-dependency Python CLI and Gradio MCP Space that evaluates extracellular vesicle (EV) characterization records against **MISEV2023** reporting dimensions—with source-aware logic for **plant-derived nanovesicles (PDNVs), tissue EVs, organoid EVs, and mitochondria-derived vesicles (MitoEVs)**—and provides transparent gap-remediation fee references linked to [ExoQuote](https://www.lifeint.cn/quote/).
 
 - **Chinese Guide**: [README_zh.md](./README_zh.md)
