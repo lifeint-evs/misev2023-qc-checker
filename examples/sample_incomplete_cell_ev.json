@@ -1,0 +1,14 @@
+{
+  "sample_id": "CELL-DRAFT-01",
+  "source_type": "cell_supernatant",
+  "starting_volume_or_mass": "50 mL conditioned media",
+  "pre_analytical_notes": "300g/2000g centrifugation",
+  "isolation_method": "Differential ultracentrifugation",
+  "orthogonal_purification": false,
+  "sizing_quantification": ["ZetaView NTA"],
+  "morphology": [],
+  "protein_quantification": false,
+  "positive_markers": ["CD63"],
+  "negative_markers": [],
+  "source_specific_checks": {}
+}

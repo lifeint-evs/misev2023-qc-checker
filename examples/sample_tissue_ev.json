@@ -1,0 +1,17 @@
+{
+  "sample_id": "TISSUE-LUNG-01",
+  "source_type": "tissue",
+  "starting_volume_or_mass": "3 g frozen porcine lung tissue",
+  "pre_analytical_notes": "Gentle collagenase enzymatic dissociation followed by 300g/2000g/10000g clearing",
+  "isolation_method": "Iodixanol density gradient UC",
+  "orthogonal_purification": true,
+  "sizing_quantification": ["NanoFCM"],
+  "morphology": ["TEM"],
+  "protein_quantification": true,
+  "positive_markers": ["CD63", "CD81", "TSG101"],
+  "negative_markers": ["Calnexin"],
+  "source_specific_checks": {
+    "tissue_enzymatic_dissociation": true,
+    "cell_viability_or_lysis_control": true
+  }
+}

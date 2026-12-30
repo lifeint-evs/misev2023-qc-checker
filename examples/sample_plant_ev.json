@@ -1,0 +1,18 @@
+{
+  "sample_id": "PLANT-SOPHORA-01",
+  "source_type": "plant",
+  "starting_volume_or_mass": "500 g fresh root",
+  "pre_analytical_notes": "Low-speed clarification 2000g/10000g and 0.45 μm filtration",
+  "isolation_method": "Sucrose cushion + iodixanol density gradient UC",
+  "orthogonal_purification": true,
+  "sizing_quantification": ["NanoFCM"],
+  "morphology": ["TEM"],
+  "protein_quantification": true,
+  "positive_markers": [],
+  "negative_markers": [],
+  "source_specific_checks": {
+    "polysaccharide_pigment_control": true,
+    "bioactive_omics_check": true,
+    "purity_ratio_checked": true
+  }
+}

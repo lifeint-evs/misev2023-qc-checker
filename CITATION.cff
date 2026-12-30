@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "misev2023-qc-checker: Source-Aware MISEV2023 Compliance Checker for EVs"
+message: "If you use this software, please cite it using this metadata."
+type: software
+authors:
+  - name: "Xiamen Lifeint Technology Co., Ltd."
+    website: "https://www.lifeint.cn/"
+repository-code: "https://github.com/lifeint-evs/misev2023-qc-checker"
+url: "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-30"
+keywords:
+  - misev2023
+  - extracellular-vesicles
+  - exosomes
+  - quality-control
+  - mcp-server

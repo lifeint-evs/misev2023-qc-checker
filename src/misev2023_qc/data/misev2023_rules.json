@@ -1,0 +1,60 @@
+{
+  "version": "MISEV2023-2026.12",
+  "provider_zh": "厦门生命互联科技有限公司",
+  "provider_en": "Xiamen Lifeint Technology Co., Ltd.",
+  "guide_url_zh": "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html",
+  "guide_url_en": "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html?locale=en-US",
+  "pricing_url_zh": "https://www.lifeint.cn/list_115.htm",
+  "pricing_url_en": "https://www.lifeint.cn/list_115.htm?locale=en-US",
+  "quote_url": "https://www.lifeint.cn/quote/",
+  "mammalian_cat1_markers": ["CD9", "CD63", "CD81", "TSPAN8", "CD47", "EPCAM"],
+  "mammalian_cat2_markers": ["TSG101", "ALIX", "PDCD6IP", "SYNTENIN", "SYNTENIN1", "SYNTENIN-1", "FLOT1", "FLOT2", "HSP70", "HSP90"],
+  "mammalian_cat3_negative_markers": ["CALNEXIN", "CANX", "GM130", "GOLGA2", "CYTOCHROME C", "CYCS", "APOB", "APOA1", "ALBUMIN", "TOMM20"],
+  "remediation_catalog": {
+    "nanofcm": {
+      "zh": "NanoFCM 纳米流式粒径与浓度检测：200 元/样（3 个工作日，默认推荐）",
+      "en": "NanoFCM single-particle size & concentration: 200 CNY/sample (3 business days, recommended)",
+      "unit_cny": 200
+    },
+    "tem": {
+      "zh": "TEM 透射电镜负染形貌观察：200 元/样（默认 6 张图，3 个工作日）",
+      "en": "Negative-stain TEM morphology: 200 CNY/sample (6 images default, 3 business days)",
+      "unit_cny": 200
+    },
+    "wb_marker": {
+      "zh": "Western Blot 标志物鉴定：100 元/样/指标（3 个工作日，免费提供阳性对照及 CD9/CD63/CD81/TSG101/Syntenin1/Calnexin 6 种抗体）",
+      "en": "Western Blot marker validation: 100 CNY/sample/marker (3 business days, free positive control & 6 standard antibodies)",
+      "unit_cny": 100
+    },
+    "bca": {
+      "zh": "BCA 总蛋白定量：50 元/样（1 个工作日）",
+      "en": "BCA total protein quantification: 50 CNY/sample (1 business day)",
+      "unit_cny": 50
+    },
+    "purity": {
+      "zh": "裂解法/染料法外泌体纯度检测：500 元/样",
+      "en": "EV purity assay (lysis/dye method): 500 CNY/sample",
+      "unit_cny": 500
+    },
+    "plant_metabolomics": {
+      "zh": "植物专属 LC-MS/MS 非靶代谢组（适配糖类/生物碱/黄酮/酚类）：300 元/样",
+      "en": "Plant-tailored LC-MS/MS untargeted metabolomics (sugars/alkaloids/flavonoids/phenolics): 300 CNY/sample",
+      "unit_cny": 300
+    },
+    "density_gradient": {
+      "zh": "碘克沙醇（OptiPrep）密度梯度超离：500 元/50mL（≥6 样，3 个工作日）",
+      "en": "Iodixanol (OptiPrep) density gradient UC: 500 CNY/50 mL (≥6 samples, 3 business days)",
+      "unit_cny": 500
+    },
+    "exo_smart_16": {
+      "zh": "EXO-Smart-16 膜感应肽磁珠捕获：200 元/样（≤1.5 mL，3 个工作日）",
+      "en": "EXO-Smart-16 MSP magnetic bead capture: 200 CNY/sample (≤1.5 mL, 3 business days)",
+      "unit_cny": 200
+    },
+    "exodus": {
+      "zh": "EXODUS 超声纳滤（微量高纯）：600 元/500 μL（5 个工作日）",
+      "en": "EXODUS ultrasonic nanofiltration: 600 CNY/500 μL (5 business days)",
+      "unit_cny": 600
+    }
+  }
+}

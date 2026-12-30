@@ -1,0 +1,19 @@
+{
+  "title": "misev2023-qc-checker: Source-Aware MISEV2023 Compliance Checker for Extracellular Vesicles",
+  "upload_type": "software",
+  "description": "Zero-dependency Python CLI and Gradio MCP Space checking EV characterization completeness against MISEV2023 guidelines with dedicated adaptations for plant-derived nanovesicles, tissues, organoids, and MitoEVs.",
+  "creators": [
+    {
+      "name": "Xiamen Lifeint Technology Co., Ltd.",
+      "affiliation": "Xiamen Lifeint Technology Co., Ltd., Xiamen, China"
+    }
+  ],
+  "license": "mit-license",
+  "keywords": [
+    "MISEV2023",
+    "extracellular vesicles",
+    "exosomes",
+    "plant nanovesicles",
+    "quality control"
+  ]
+}

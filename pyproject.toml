@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "misev2023-qc-checker"
+version = "0.1.0"
+description = "Open-source MISEV2023 peer-review compliance checker for extracellular vesicles (EVs) with plant/tissue/organoid/MitoEV adaptations and transparent gap-remediation fee references."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Xiamen Lifeint Technology Co., Ltd." }
+]
+keywords = ["extracellular-vesicles", "exosomes", "misev2023", "quality-control", "plant-nanovesicles"]
+
+[project.urls]
+Homepage = "https://www.lifeint.cn/guides/misev2023-ev-qc-checklist.html"
+Pricing = "https://www.lifeint.cn/list_115.htm"
+QuoteCalculator = "https://www.lifeint.cn/quote/"
+
+[project.scripts]
+misev2023-qc = "misev2023_qc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+misev2023_qc = ["data/*.json"]
